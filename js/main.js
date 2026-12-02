@@ -6,73 +6,78 @@
 (function () {
   'use strict';
 
-  /* ---------- Dark Mode ---------- */
-  const themeToggle = document.getElementById('theme-toggle');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+  var root = document.documentElement;
 
-  function getTheme() {
-    const stored = localStorage.getItem('theme');
-    if (stored) return stored;
-    return prefersDark.matches ? 'dark' : 'light';
+  /* ---------- Theme ---------- */
+  // The initial theme is set by the inline script in <head> (before first paint).
+  var themeToggle = document.getElementById('theme-toggle');
+  var themeColor = document.querySelector('meta[name="theme-color"]');
+  var prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function storedTheme() {
+    try {
+      return localStorage.getItem('theme');
+    } catch (e) {
+      return null;
+    }
   }
 
   function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
+    root.setAttribute('data-theme', theme);
     if (themeToggle) {
       themeToggle.setAttribute('aria-label',
         theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
       );
-      themeToggle.innerHTML = theme === 'dark'
-        ? '<i class="fa-solid fa-sun"></i>'
-        : '<i class="fa-solid fa-moon"></i>';
+    }
+    if (themeColor) {
+      themeColor.setAttribute('content', theme === 'dark' ? '#0b2523' : '#f0f9f7');
     }
   }
 
-  applyTheme(getTheme());
+  applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
 
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
-      const current = document.documentElement.getAttribute('data-theme');
-      applyTheme(current === 'dark' ? 'light' : 'dark');
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+      // Only an explicit choice is remembered; otherwise the system setting is followed.
+      try {
+        localStorage.setItem('theme', next);
+      } catch (e) { /* storage unavailable */ }
     });
   }
 
-  prefersDark.addEventListener('change', function (e) {
-    if (!localStorage.getItem('theme')) {
+  function onSystemThemeChange(e) {
+    if (!storedTheme()) {
       applyTheme(e.matches ? 'dark' : 'light');
     }
-  });
-
-  /* ---------- Mobile Nav Toggle ---------- */
-  const navToggle = document.getElementById('nav-toggle');
-  const navMenu = document.getElementById('nav-menu');
-
-  function closeMenu() {
-    navToggle.classList.remove('is-active');
-    navMenu.classList.remove('is-open');
-    navToggle.setAttribute('aria-expanded', 'false');
   }
 
-  function openMenu() {
-    navToggle.classList.add('is-active');
-    navMenu.classList.add('is-open');
-    navToggle.setAttribute('aria-expanded', 'true');
+  if (prefersDark.addEventListener) {
+    prefersDark.addEventListener('change', onSystemThemeChange);
+  } else if (prefersDark.addListener) {
+    prefersDark.addListener(onSystemThemeChange);
+  }
+
+  /* ---------- Mobile Nav Toggle ---------- */
+  var navToggle = document.getElementById('nav-toggle');
+  var navMenu = document.getElementById('nav-menu');
+
+  function setMenu(open) {
+    navMenu.classList.toggle('is-open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? 'Close' : 'Menu';
   }
 
   if (navToggle && navMenu) {
     navToggle.addEventListener('click', function () {
-      if (navMenu.classList.contains('is-open')) {
-        closeMenu();
-      } else {
-        openMenu();
-      }
+      setMenu(!navMenu.classList.contains('is-open'));
     });
 
     // Close menu on link click
     navMenu.querySelectorAll('a').forEach(function (link) {
       link.addEventListener('click', function () {
-        closeMenu();
+        setMenu(false);
       });
     });
 
@@ -81,100 +86,48 @@
       if (navMenu.classList.contains('is-open') &&
           !navMenu.contains(e.target) &&
           !navToggle.contains(e.target)) {
-        closeMenu();
+        setMenu(false);
+      }
+    });
+
+    // Close menu with Escape
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navMenu.classList.contains('is-open')) {
+        setMenu(false);
+        navToggle.focus();
       }
     });
   }
 
-  /* ---------- Sticky Nav Shadow ---------- */
-  var nav = document.querySelector('.nav');
-  if (nav) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 10) {
-        nav.classList.add('nav--scrolled');
-      } else {
-        nav.classList.remove('nav--scrolled');
-      }
-    }, { passive: true });
-  }
-
   /* ---------- Active Nav Link Highlighting ---------- */
-  var sections = document.querySelectorAll('section[id], .hero[id]');
+  var sections = document.querySelectorAll('main section[id]');
   var navLinks = document.querySelectorAll('.nav__links a[href^="#"]');
 
   function updateActiveLink() {
     var scrollPos = window.scrollY + 100;
+    var currentId = null;
 
     sections.forEach(function (section) {
-      var top = section.offsetTop;
-      var height = section.offsetHeight;
-      var id = section.getAttribute('id');
-
-      if (scrollPos >= top && scrollPos < top + height) {
-        navLinks.forEach(function (link) {
-          link.classList.remove('active');
-          if (link.getAttribute('href') === '#' + id) {
-            link.classList.add('active');
-          }
-        });
+      if (scrollPos >= section.offsetTop) {
+        currentId = section.getAttribute('id');
       }
+    });
+
+    // At the very bottom the last section may be too short to reach the top
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2 && sections.length) {
+      currentId = sections[sections.length - 1].getAttribute('id');
+    }
+
+    navLinks.forEach(function (link) {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
     });
   }
 
   window.addEventListener('scroll', updateActiveLink, { passive: true });
+  window.addEventListener('resize', updateActiveLink, { passive: true });
   updateActiveLink();
 
-  /* ---------- Scroll Animations (IntersectionObserver) ---------- */
-  var fadeElements = document.querySelectorAll('.fade-in');
-
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -40px 0px'
-    });
-
-    fadeElements.forEach(function (el) {
-      observer.observe(el);
-    });
-  } else {
-    // Fallback: show all immediately
-    fadeElements.forEach(function (el) {
-      el.classList.add('is-visible');
-    });
-  }
-
-  /* ---------- Read More / Bio Toggle ---------- */
-  var readMoreBtn = document.getElementById('read-more-btn');
-  var bioCollapsed = document.querySelector('.hero__bio-collapsed');
-
-  if (readMoreBtn && bioCollapsed) {
-    readMoreBtn.addEventListener('click', function () {
-      var isExpanded = bioCollapsed.classList.toggle('is-expanded');
-      readMoreBtn.classList.toggle('is-expanded');
-      readMoreBtn.querySelector('.text').textContent = isExpanded ? 'Read less' : 'Read more';
-    });
-  }
-
   /* ---------- Email Obfuscation ---------- */
-  document.querySelectorAll('.email-protect').forEach(function (el) {
-    var user = el.getAttribute('data-user');
-    var domain = el.getAttribute('data-domain');
-    if (user && domain) {
-      var addr = user + '@' + domain;
-      var link = document.createElement('a');
-      link.href = 'mai' + 'lto:' + addr;
-      link.textContent = addr;
-      el.appendChild(link);
-    }
-  });
-
   document.querySelectorAll('.email-link').forEach(function (el) {
     var user = el.getAttribute('data-user');
     var domain = el.getAttribute('data-domain');
@@ -183,20 +136,26 @@
     }
   });
 
-  /* ---------- Back to Top ---------- */
-  var backToTop = document.getElementById('back-to-top');
+  /* ---------- Name Pronunciation ---------- */
+  // Without JS the link simply opens the audio file.
+  var pronounceLink = document.getElementById('pronounce-link');
+  var pronounceAudio = null;
 
-  if (backToTop) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 400) {
-        backToTop.classList.add('is-visible');
-      } else {
-        backToTop.classList.remove('is-visible');
+  if (pronounceLink && typeof Audio === 'function') {
+    pronounceLink.setAttribute('role', 'button');
+    pronounceLink.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (!pronounceAudio) {
+        pronounceAudio = new Audio(pronounceLink.getAttribute('href'));
       }
-    }, { passive: true });
-
-    backToTop.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      pronounceAudio.currentTime = 0;
+      var playing = pronounceAudio.play();
+      if (playing && typeof playing.catch === 'function') {
+        playing.catch(function () {
+          // Playback was blocked or failed: fall back to opening the file.
+          window.location.href = pronounceLink.getAttribute('href');
+        });
+      }
     });
   }
 

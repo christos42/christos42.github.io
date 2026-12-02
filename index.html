@@ -5,44 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- Primary SEO Meta Tags -->
-  <title>Christos Theodoropoulos — AI Solutions Architect | PhD in Computer Science</title>
-  <meta name="title" content="Christos Theodoropoulos — AI Solutions Architect | PhD in Computer Science">
-  <meta name="description" content="Christos Theodoropoulos, PhD — AI Solutions Architect at Qity. Expertise in Natural Language Processing, Knowledge Graphs, Deep Learning, and Biomedical AI. PhD from KU Leuven. Publications at ACL, CoNLL, IEEE. Based in Belgium.">
+  <title>Christos Theodoropoulos — Member of Technical Staff, AI Expert at VIB | PhD in Computer Science</title>
+  <meta name="title" content="Christos Theodoropoulos — Member of Technical Staff, AI Expert at VIB | PhD in Computer Science">
+  <meta name="description" content="Christos Theodoropoulos, PhD — Member of Technical Staff, AI Expert at VIB, bridging AI and brain science. Expertise in Natural Language Processing, Knowledge Graphs, Deep Learning, and Biomedical AI. PhD from KU Leuven. Publications at ACL, CoNLL, IEEE. Based in Belgium.">
   <meta name="author" content="Christos Theodoropoulos">
-  <meta name="keywords" content="Christos Theodoropoulos, AI Solutions Architect, PhD Computer Science, KU Leuven, Natural Language Processing, NLP, Knowledge Graphs, Deep Learning, Machine Learning, Information Extraction, Biomedical AI, Contrastive Learning, Graph Neural Networks, Relation Extraction, Named Entity Recognition, Belgium, Greece, NTUA, IBM Research, Qity">
+  <meta name="keywords" content="Christos Theodoropoulos, Member of Technical Staff, AI Expert, VIB, VIB.AI, Neuroscience, Large Language Models, Generative AI, PhD Computer Science, KU Leuven, Natural Language Processing, NLP, Knowledge Graphs, Deep Learning, Machine Learning, Information Extraction, Biomedical AI, Contrastive Learning, Graph Neural Networks, Relation Extraction, Named Entity Recognition, Belgium, Greece, NTUA, IBM Research, Qity">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://christos42.github.io/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://christos42.github.io/">
-  <meta property="og:title" content="Christos Theodoropoulos — AI Solutions Architect | PhD in Computer Science">
-  <meta property="og:description" content="AI Solutions Architect at Qity. PhD from KU Leuven. Research in NLP, Knowledge Graphs, Deep Learning, and Biomedical AI. Publications at ACL, CoNLL, IEEE Access.">
+  <meta property="og:title" content="Christos Theodoropoulos — Member of Technical Staff, AI Expert at VIB | PhD in Computer Science">
+  <meta property="og:description" content="Member of Technical Staff, AI Expert at VIB, bridging AI and brain science. PhD from KU Leuven. Research in NLP, Knowledge Graphs, Deep Learning, and Biomedical AI. Publications at ACL, CoNLL, IEEE Access.">
   <meta property="og:image" content="https://christos42.github.io/img/profilepic.jpeg">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Christos Theodoropoulos">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Christos Theodoropoulos — AI Solutions Architect | PhD">
-  <meta name="twitter:description" content="AI Solutions Architect at Qity. PhD from KU Leuven. Research in NLP, Knowledge Graphs, and Deep Learning.">
+  <meta name="twitter:title" content="Christos Theodoropoulos — Member of Technical Staff, AI Expert at VIB | PhD">
+  <meta name="twitter:description" content="Member of Technical Staff, AI Expert at VIB. PhD from KU Leuven. Research in NLP, Knowledge Graphs, and Deep Learning.">
   <meta name="twitter:image" content="https://christos42.github.io/img/profilepic.jpeg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="img/42_icon.jpeg">
   <link rel="apple-touch-icon" href="img/42_icon.jpeg">
 
+  <!-- Theme: set before first paint so the page never flashes the wrong one -->
+  <meta name="theme-color" content="#f0f9f7">
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Preload critical assets -->
-  <link rel="preload" as="image" href="img/profilepic.jpeg">
+  <link rel="preload" as="image" href="img/profilepic_480.jpeg">
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/main.css">
@@ -57,11 +66,11 @@
     "familyName": "Theodoropoulos",
     "url": "https://christos42.github.io/",
     "image": "https://christos42.github.io/img/profilepic.jpeg",
-    "jobTitle": "AI Solutions Architect",
+    "jobTitle": "Member of Technical Staff, AI Expert",
     "worksFor": {
       "@type": "Organization",
-      "name": "Qity",
-      "url": "https://www.qity.be/"
+      "name": "VIB",
+      "url": "https://vib.be/"
     },
     "alumniOf": [
       {
@@ -103,7 +112,9 @@
     ],
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Erpe-Mere",
+      "streetAddress": "Onderwijs en Navorsing 6 (ON6), Herestraat",
+      "postalCode": "3000",
+      "addressLocality": "Leuven",
       "addressCountry": "BE"
     },
     "nationality": {
@@ -126,18 +137,9 @@
 <body id="page-top" itemscope itemtype="https://schema.org/WebPage">
 
   <!-- Navigation -->
-  <nav class="nav" role="navigation" aria-label="Main navigation">
-    <div class="nav__inner">
-      <a href="#about" class="nav__brand">
-        <span class="nav__initials">CT</span>
-        <span>Christos Theodoropoulos</span>
-      </a>
-
-      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="#about" class="nav__brand">Christos Theodoropoulos</a>
 
       <div class="nav__menu" id="nav-menu">
         <ul class="nav__links">
@@ -147,522 +149,600 @@
           <li><a href="#publications">Publications</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="nav__right">
-          <button class="nav__theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-            <i class="fa-solid fa-moon"></i>
-          </button>
-          <a href="pdf/Christos_Theodoropoulos_CV_2.pdf" target="_blank" rel="noopener" class="nav__cv-link">
-            <i class="fa-solid fa-file-arrow-down"></i> CV
-          </a>
-        </div>
+        <a href="pdf/Christos_Theodoropoulos_CV_2.pdf" target="_blank" rel="noopener" class="nav__cv">
+          CV
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
       </div>
+
+      <button class="nav__theme" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false">Menu</button>
     </div>
   </nav>
 
-  <main role="main">
+  <main>
 
-  <!-- Hero / About -->
-  <section id="about" class="hero">
-    <div class="container">
-      <div class="hero__grid">
-        <!-- Left: Photo Card -->
-        <div class="hero__photo-card fade-in">
-          <img src="img/profilepic.jpeg" alt="Christos Theodoropoulos" class="hero__photo" width="220" height="220">
+  <!-- About -->
+  <section id="about">
+
+    <div class="hero">
+      <div class="container block">
+        <div class="hero__media">
+          <img src="img/profilepic_480.jpeg" alt="Christos Theodoropoulos" class="hero__photo" width="120" height="120">
+        </div>
+        <div>
+          <p class="hero__greeting">Hello, world!</p>
           <h1 class="hero__name">Christos Theodoropoulos</h1>
-          <p class="hero__title">AI Solutions Architect @ Qity</p>
-          <ul class="hero__social">
-            <li><a href="https://www.linkedin.com/in/christostheodoropoulos/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
-            <li><a href="https://scholar.google.gr/citations?user=AltQgHgAAAAJ&hl=en&authuser=1" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
-            <li><a href="https://github.com/christos42" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-            <li><a href="#contact" class="email-link" data-user="theodoropoulos.christos" data-domain="pm.me" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
+          <p class="hero__role">Member of Technical Staff, AI Expert <span class="hero__at">@</span> <a href="https://vib.be/en#/" target="_blank" rel="noopener">VIB</a></p>
+          <ul class="hero__links">
+            <li><a href="https://www.linkedin.com/in/christostheodoropoulos/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://scholar.google.gr/citations?user=AltQgHgAAAAJ&hl=en&authuser=1" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://github.com/christos42" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="#contact" class="email-link" data-user="theodoropoulos.christos" data-domain="pm.me">Email</a></li>
           </ul>
         </div>
+      </div>
+    </div>
 
-        <!-- Right: Bio -->
-        <div class="fade-in">
-          <h2 class="hero__greeting">Hello, world<span>!</span></h2>
-          <div class="hero__bio" id="bio-content">
-            <div class="hero__bio-collapsed">
-              <p>Hi, I'm Christos Theodoropoulos — currently employed as AI Solutions Architect at Qity, working alongside the developers and system architects to lay the foundations for AI-driven solutions, helping to strengthen and extend the capabilities of Qity platforms on the intersection of Engineering, Regulatory, Quality, and AI. Previously, I worked as Senior Data Scientist at EarlyTracks, where I used <strong>artificial intelligence</strong> and <strong>natural language processing</strong> to turn electronic health records into meaningful formal insights. I'm passionate about applying machine learning and artificial intelligence tools to real-world problems, especially in life sciences and human-centered technologies.</p>
+    <div class="container section section--first">
+      <div class="block">
+        <h2 class="block__label">Current role</h2>
+        <div class="prose">
+          <p class="lede">Bridging AI and brain science in a shared role between VIB.AI's Machine Learning Expertise Unit and the Center for Neuroscience.</p>
+          <ul class="focus">
+            <li>Building LLM-powered pilots for neuroscience research, from synapses and circuits to neurodegeneration and neurodevelopment.</li>
+            <li>Engineering VIB's institutional intelligence layer: agentic bioinformatics workflows, RAG systems and AI-assisted experimental design.</li>
+            <li>Turning literature and biological data into discovery through text mining, multimodal integration and knowledge extraction.</li>
+            <li>Partnering with wet-lab and computational scientists to find where generative AI can speed up research.</li>
+            <li>Scaling pilots into institute-wide tools with VIB's AI Studio, powered by HPC and large-scale GPU infrastructure.</li>
+            <li>Championing ethical, transparent and responsible AI in the life sciences.</li>
+          </ul>
+        </div>
+      </div>
 
-              <p>I studied Electrical and Computer Engineering at the National Technical University of Athens (NTUA), where I focused on computer science and graduated with great distinction. My thesis explored how deep learning can be used for <strong>human emotion recognition</strong> from facial expressions in real-time <strong>video</strong> conversations, uncovering the nuanced interplay of emotions in dynamic interactions — think of it as teaching machines to read the room. After that, I worked on <strong>eye-tracking</strong> and <strong>gaze localization</strong> in driving scenarios at the I-SENSE Group, before moving to Belgium to pursue an advanced Master's in Artificial Intelligence at KU Leuven. There, I dug into <strong>fMRI</strong> data and used deep neural networks to clean up <strong>brain scans</strong> — work that was later published in a signal processing conference (EUSIPCO).</p>
+      <div class="block">
+        <h2 class="block__label">Background</h2>
+        <div class="prose">
+          <p>Before joining VIB, I worked as AI Solutions Architect at Qity, alongside the developers and system architects, to lay the foundations for AI-driven solutions, helping to strengthen and extend the capabilities of Qity platforms on the intersection of Engineering, Regulatory, Quality, and AI. Earlier, I worked as Senior Data Scientist at EarlyTracks, where I used <strong>artificial intelligence</strong> and <strong>natural language processing</strong> to turn electronic health records into meaningful formal insights. I'm passionate about applying machine learning and artificial intelligence tools to real-world problems, especially in life sciences and human-centered technologies.</p>
 
-              <p>In my last academic journey, starting at 2020, I pursued my PhD in Computer Science at KU Leuven, focusing on <strong>natural language processing</strong> and <strong>knowledge extraction</strong>. I spearheaded the creation of an end-to-end open-source knowledge extraction system from the ground up. This endeavor, potentially incorporated the expert-in-the-loop paradigm, seamlessly aligns with the tenets of lifelong learning. Recognizing the challenge of navigating vast volumes of research text daily, my unwavering focus has centered on the realm of biomedical text. Within this domain, I've embarked on a mission with far-reaching implications by tackling the intricate complexities of two formidable yet unresolved diseases: <strong>Alzheimer's disease</strong> and <strong>Rett syndrome</strong>.</p>
+          <details class="more">
+            <summary>
+              <span class="more__show">Read more</span><span class="more__hide">Read less</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
 
-              <p>However, my aspirations don't stop at disease comprehension through seamless knowledge extraction. During my PhD, my research extended to the frontier of <strong>personalized medicine</strong>, where I harnessed the potential of <strong>person-centric knowledge graphs</strong> to create a holistic view of patients. A notable accomplishment that adorns my research journey is the creation of a <strong>contrastive learning</strong> framework, ingeniously integrating both <strong>graph</strong> and <strong>text</strong> modalities to instill relation-oriented structure into Language Models like BERT and RoBERTa. This novel approach has empowered me to transcend the constraints of traditional text encoders, ushering in a new era of possibilities. By translating the acquired embedding spaces into tangible solutions, I've ventured into the realms of <strong>relation extraction</strong> and <strong>named entity recognition</strong>, solving these intricate tasks using deceptively simple yet effective classifiers like KNN. At the later stage of my PhD, I've had the chance to conduct a short research visit in the Idiap Research Institute in Switzerland. I've also attended two OxML summer schools organized by <a href="https://www.globalgoals.ai/" target="_blank" rel="noopener">AI for Global Goals</a> in collaboration with <a href="https://cifar.ca/" target="_blank" rel="noopener">CIFAR</a> and the University of Oxford diving deeper into <strong>health AI</strong>, <strong>representation learning</strong>, and <strong>generative models</strong>. Along the way, I've served as a reviewer for top journals and conferences like ACL Rolling Review and IEEE TPAMI.</p>
+            <p>I studied Electrical and Computer Engineering at the National Technical University of Athens (NTUA), where I focused on computer science and graduated with great distinction. My thesis explored how deep learning can be used for <strong>human emotion recognition</strong> from facial expressions in real-time <strong>video</strong> conversations, uncovering the nuanced interplay of emotions in dynamic interactions — think of it as teaching machines to read the room. After that, I worked on <strong>eye-tracking</strong> and <strong>gaze localization</strong> in driving scenarios at the I-SENSE Group, before moving to Belgium to pursue an advanced Master's in Artificial Intelligence at KU Leuven. There, I dug into <strong>fMRI</strong> data and used deep neural networks to clean up <strong>brain scans</strong> — work that was later published in a signal processing conference (EUSIPCO).</p>
 
-              <p>Beyond academia, my expedition led me to the vanguard of innovation as a research scientist intern at IBM Research. Here, I had the privilege of immersing myself in projects that not only stoked the flames of my curiosity but also enriched my repertoire of skills. A significant chapter in this journey involved insights from Electronic Health Records (EHR) to construct person-centric knowledge graphs. This endeavor saw me wield the power of the HSPO ontology and harness the prowess of <strong>Graph Neural Networks</strong> (GNNs) to tackle the formidable task of predicting intensive care unit readmissions. Embracing the spirit of versatility, my explorations expanded to encompass the fascinating domain of embedding learning for heterogeneous graphs. These explorations are on the brink of yielding results in the shape of upcoming research publications. The team's influence also extends into the realm of open-source collaboration. I've been instrumental in fortifying IBM's commitment to knowledge dissemination, playing a pivotal role in bolstering their open-source initiative, exemplified by the <a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener">repository</a>. In a testament to my innovation, and inventiveness, I proudly stand as the primary inventor in a patent filing.</p>
+            <p>In my last academic journey, starting at 2020, I pursued my PhD in Computer Science at KU Leuven, focusing on <strong>natural language processing</strong> and <strong>knowledge extraction</strong>. I spearheaded the creation of an end-to-end open-source knowledge extraction system from the ground up. This endeavor, potentially incorporated the expert-in-the-loop paradigm, seamlessly aligns with the tenets of lifelong learning. Recognizing the challenge of navigating vast volumes of research text daily, my unwavering focus has centered on the realm of biomedical text. Within this domain, I've embarked on a mission with far-reaching implications by tackling the intricate complexities of two formidable yet unresolved diseases: <strong>Alzheimer's disease</strong> and <strong>Rett syndrome</strong>.</p>
 
-              <p>As for my roots, I hail from Tripolis, the capital of <a href="https://en.wikipedia.org/wiki/Arcadia_(region)" target="_blank" rel="noopener">Arcadia</a>, steeped in history and surrounded by beautiful nature. My formative years were then shaped in Athens, where seven years of studying, working, and immersing myself in the city's energy left an indelible mark. Today, I'm nestled in Brussels, a cosmopolitan hub pulsating at the heart of Europe, characterized by its multicultural essence and lively spirit.</p>
+            <p>However, my aspirations don't stop at disease comprehension through seamless knowledge extraction. During my PhD, my research extended to the frontier of <strong>personalized medicine</strong>, where I harnessed the potential of <strong>person-centric knowledge graphs</strong> to create a holistic view of patients. A notable accomplishment that adorns my research journey is the creation of a <strong>contrastive learning</strong> framework, ingeniously integrating both <strong>graph</strong> and <strong>text</strong> modalities to instill relation-oriented structure into Language Models like BERT and RoBERTa. This novel approach has empowered me to transcend the constraints of traditional text encoders, ushering in a new era of possibilities. By translating the acquired embedding spaces into tangible solutions, I've ventured into the realms of <strong>relation extraction</strong> and <strong>named entity recognition</strong>, solving these intricate tasks using deceptively simple yet effective classifiers like KNN. At the later stage of my PhD, I've had the chance to conduct a short research visit in the Idiap Research Institute in Switzerland. I've also attended two OxML summer schools organized by <a href="https://www.globalgoals.ai/" target="_blank" rel="noopener">AI for Global Goals</a> in collaboration with <a href="https://cifar.ca/" target="_blank" rel="noopener">CIFAR</a> and the University of Oxford diving deeper into <strong>health AI</strong>, <strong>representation learning</strong>, and <strong>generative models</strong>. Along the way, I've served as a reviewer for top journals and conferences like ACL Rolling Review and IEEE TPAMI.</p>
 
-              <p>For deeper insights into my journey and potential collaborations, I invite you to explore my <a href="pdf/Christos_Theodoropoulos_CV_2.pdf" target="_blank" rel="noopener">CV</a> or <a href="#contact">reach out</a> to me directly. And if the allure of Greece beckons, I stand ready to offer recommendations. Here's to embracing the journey of knowledge, discovery, and shared experiences!</p>
-            </div>
+            <p>Beyond academia, my expedition led me to the vanguard of innovation as a research scientist intern at IBM Research. Here, I had the privilege of immersing myself in projects that not only stoked the flames of my curiosity but also enriched my repertoire of skills. A significant chapter in this journey involved insights from Electronic Health Records (EHR) to construct person-centric knowledge graphs. This endeavor saw me wield the power of the HSPO ontology and harness the prowess of <strong>Graph Neural Networks</strong> (GNNs) to tackle the formidable task of predicting intensive care unit readmissions. Embracing the spirit of versatility, my explorations expanded to encompass the fascinating domain of embedding learning for heterogeneous graphs. These explorations are on the brink of yielding results in the shape of upcoming research publications. The team's influence also extends into the realm of open-source collaboration. I've been instrumental in fortifying IBM's commitment to knowledge dissemination, playing a pivotal role in bolstering their open-source initiative, exemplified by the <a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener">repository</a>. In a testament to my innovation, and inventiveness, I proudly stand as the primary inventor in a patent filing.</p>
 
-            <button class="hero__read-more" id="read-more-btn" type="button">
-              <span class="text">Read more</span>
-              <span class="icon"><i class="fa-solid fa-chevron-down"></i></span>
-            </button>
-          </div>
+            <p>As for my roots, I hail from Tripolis, the capital of <a href="https://en.wikipedia.org/wiki/Arcadia_(region)" target="_blank" rel="noopener">Arcadia</a>, steeped in history and surrounded by beautiful nature. My formative years were then shaped in Athens, where seven years of studying, working, and immersing myself in the city's energy left an indelible mark. Today, I'm nestled in Brussels, a cosmopolitan hub pulsating at the heart of Europe, characterized by its multicultural essence and lively spirit.</p>
+
+            <p>For deeper insights into my journey and potential collaborations, I invite you to explore my <a href="pdf/Christos_Theodoropoulos_CV_2.pdf" target="_blank" rel="noopener">CV</a> or <a href="#contact">reach out</a> to me directly. And if the allure of Greece beckons, I stand ready to offer recommendations. Here's to embracing the journey of knowledge, discovery, and shared experiences!</p>
+          </details>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Experience -->
-  <section id="experience" class="section section--alt">
-    <div class="container">
-      <h2 class="section__title fade-in">Experience</h2>
-
-      <div class="experience__grid">
-        <!-- Education -->
-        <div class="experience__column fade-in">
-          <h3><span class="icon"><i class="fa-solid fa-graduation-cap"></i></span> Education</h3>
-          <div class="timeline">
-            <div class="timeline__item">
-              <span class="timeline__date">2020 – 2025</span>
-              <div class="timeline__card">
-                <img src="img/KUL_logo.png" alt="KU Leuven" class="timeline__logo">
-                <div class="timeline__org"><a href="https://wms.cs.kuleuven.be/cs/english" target="_blank" rel="noopener">KU Leuven</a></div>
-                <div class="timeline__role">PhD in Computer Science</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2019 – 2020</span>
-              <div class="timeline__card">
-                <img src="img/KUL_logo.png" alt="KU Leuven" class="timeline__logo">
-                <div class="timeline__org"><a href="https://wms.cs.kuleuven.be/cs/english" target="_blank" rel="noopener">KU Leuven</a></div>
-                <div class="timeline__role">Advanced MSc in Artificial Intelligence</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2012 – 2018</span>
-              <div class="timeline__card">
-                <img src="img/ntua.svg" alt="NTUA" class="timeline__logo">
-                <div class="timeline__org"><a href="https://www.ece.ntua.gr/en" target="_blank" rel="noopener">National Technical University of Athens</a></div>
-                <div class="timeline__role">BSc &amp; MSc in Electrical and Computer Engineering</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Professional Experience -->
-        <div class="experience__column fade-in">
-          <h3><span class="icon"><i class="fa-solid fa-briefcase"></i></span> Professional Experience</h3>
-          <div class="timeline">
-            <div class="timeline__item">
-              <span class="timeline__date">2025 – 2026</span>
-              <div class="timeline__card">
-                <img src="img/eu_logo.png" alt="European Commission" class="timeline__logo">
-                <div class="timeline__org"><a href="https://commission.europa.eu/" target="_blank" rel="noopener">European Commission</a></div>
-                <div class="timeline__role">Scientific Expert</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2025 – Present</span>
-              <div class="timeline__card">
-                <img src="img/qity_logo.png" alt="Qity" class="timeline__logo">
-                <div class="timeline__org"><a href="https://www.qity.be/" target="_blank" rel="noopener">Qity</a></div>
-                <div class="timeline__role">AI Solutions Architect</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2025 – Present</span>
-              <div class="timeline__card">
-                <img src="img/tmc_logo.png" alt="TMC" class="timeline__logo">
-                <div class="timeline__org"><a href="https://www.themembercompany.com/" target="_blank" rel="noopener">TMC</a></div>
-                <div class="timeline__role">Employeneur</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2025</span>
-              <div class="timeline__card">
-                <img src="img/earlytracks_logo.png" alt="EarlyTracks" class="timeline__logo">
-                <div class="timeline__org"><a href="https://www.earlytracks.com/" target="_blank" rel="noopener">EarlyTracks</a></div>
-                <div class="timeline__role">Senior Data Scientist</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2020 – 2025</span>
-              <div class="timeline__card">
-                <img src="img/liir_logo.png" alt="LIIR Lab" class="timeline__logo">
-                <div class="timeline__org"><a href="https://liir.cs.kuleuven.be" target="_blank" rel="noopener">Language Intelligence &amp; Information Retrieval Lab</a></div>
-                <div class="timeline__role">Doctoral Researcher</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2022</span>
-              <div class="timeline__card">
-                <img src="img/ibm_logo.png" alt="IBM Research" class="timeline__logo">
-                <div class="timeline__org"><a href="https://research.ibm.com/" target="_blank" rel="noopener">IBM Research</a></div>
-                <div class="timeline__role">Research Scientist Intern</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2019</span>
-              <div class="timeline__card">
-                <img src="img/i_sense_logo.png" alt="I-SENSE Group" class="timeline__logo">
-                <div class="timeline__org"><a href="https://i-sense.iccs.gr" target="_blank" rel="noopener">I-SENSE Group, ICCS</a></div>
-                <div class="timeline__role">Researcher, Deep Learning Engineer</div>
-              </div>
-            </div>
-            <div class="timeline__item">
-              <span class="timeline__date">2018</span>
-              <div class="timeline__card">
-                <img src="img/feel_logo.png" alt="Feel Therapeutics" class="timeline__logo">
-                <div class="timeline__org"><a href="https://www.myfeel.co" target="_blank" rel="noopener">Feel Therapeutics</a></div>
-                <div class="timeline__role">Data Scientist</div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <section id="experience" class="container section">
+    <div class="block">
+      <h2 class="block__label">Experience</h2>
+      <div>
+        <ol class="rows rows--wide">
+          <li class="row">
+            <span class="row__date">2026 – Present</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://vib.be/en#/" target="_blank" rel="noopener">VIB</a>
+              <span class="role__title">Member of Technical Staff, AI Expert</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2025 – 2026</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://commission.europa.eu/" target="_blank" rel="noopener">European Commission</a>
+              <span class="role__title">Scientific Expert</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2025 – 2026</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://www.qity.be/" target="_blank" rel="noopener">Qity</a>
+              <span class="role__title">AI Solutions Architect</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2025 – 2026</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://www.themembercompany.com/" target="_blank" rel="noopener">TMC</a>
+              <span class="role__title">Employeneur</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2025</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://www.earlytracks.com/" target="_blank" rel="noopener">EarlyTracks</a>
+              <span class="role__title">Senior Data Scientist</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2020 – 2025</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://liir.cs.kuleuven.be" target="_blank" rel="noopener">Language Intelligence &amp; Information Retrieval Lab</a>
+              <span class="role__title">Doctoral Researcher</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2022</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://research.ibm.com/" target="_blank" rel="noopener">IBM Research</a>
+              <span class="role__title">Research Scientist Intern</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2019</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://i-sense.iccs.gr" target="_blank" rel="noopener">I-SENSE Group, ICCS</a>
+              <span class="role__title">Researcher, Deep Learning Engineer</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2018</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://www.myfeel.co" target="_blank" rel="noopener">Feel Therapeutics</a>
+              <span class="role__title">Data Scientist</span>
+            </span>
+          </li>
+        </ol>
       </div>
+    </div>
 
-      <div class="experience__cta fade-in">
-        <a href="pdf/Christos_Theodoropoulos_CV_2.pdf" target="_blank" rel="noopener">
-          <i class="fa-solid fa-file-arrow-down"></i> View full CV (PDF)
-        </a>
+    <div class="block">
+      <h2 class="block__label">Education</h2>
+      <div>
+        <ol class="rows rows--wide">
+          <li class="row">
+            <span class="row__date">2020 – 2025</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://wms.cs.kuleuven.be/cs/english" target="_blank" rel="noopener">KU Leuven</a>
+              <span class="role__title">PhD in Computer Science</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2019 – 2020</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://wms.cs.kuleuven.be/cs/english" target="_blank" rel="noopener">KU Leuven</a>
+              <span class="role__title">Advanced MSc in Artificial Intelligence</span>
+            </span>
+          </li>
+          <li class="row">
+            <span class="row__date">2012 – 2018</span>
+            <span class="row__body role">
+              <a class="role__org" href="https://www.ece.ntua.gr/en" target="_blank" rel="noopener">National Technical University of Athens</a>
+              <span class="role__title">BSc &amp; MSc in Electrical and Computer Engineering</span>
+            </span>
+          </li>
+        </ol>
+
+        <p class="block__more">
+          <a href="pdf/Christos_Theodoropoulos_CV_2.pdf" target="_blank" rel="noopener" class="arrow-link">
+            View full CV (PDF)
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </p>
       </div>
     </div>
   </section>
 
   <!-- News -->
-  <section id="news" class="section">
-    <div class="container">
-      <h2 class="section__title fade-in">News</h2>
+  <section id="news" class="container section">
+    <div class="block">
+      <h2 class="block__label">News</h2>
+      <div>
 
-      <ul class="news__list">
-        <li class="news__year-divider">2025</li>
+        <!-- 2026 -->
+        <ul class="rows">
+          <li class="row">
+            <time class="row__date" datetime="2026-10">10/2026</time>
+            <span class="row__body">Joined <a href="https://vib.be/en#/" target="_blank" rel="noopener">VIB</a> as Member of Technical Staff, AI Expert, aiming to serve the research of Life Sciences.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2026-09">09/2026</time>
+            <span class="row__body"><a href="https://www.qity.be/" target="_blank" rel="noopener">Qity</a> released <a href="https://marketplace.atlassian.com/apps/3860314837/design-control-for-jira?hosting=cloud&amp;tab=overview" target="_blank" rel="noopener">Design Control for Jira</a> in Atlassian's Marketplace, where I led the development of the AI Agent.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2026-08">08/2026</time>
+            <span class="row__body"><a href="https://www.qity.be/" target="_blank" rel="noopener">Qity</a> released <a href="https://marketplace.atlassian.com/apps/3669831043/quality-events-for-jira?hosting=cloud&amp;tab=overview" target="_blank" rel="noopener">Quality Events for Jira</a> in Atlassian's Marketplace, where I led the development of the AI Agent.</span>
+          </li>
+        </ul>
 
-        <li class="news__item fade-in">
-          <span class="news__date">10/2025</span>
-          <span class="news__content">Appointed by the Research Executive Agency, under the authority of the European Commission, to serve as Scientific Expert.</span>
-        </li>
+        <!-- 2025 -->
+        <ul class="rows">
+          <li class="row">
+            <time class="row__date" datetime="2025-10">10/2025</time>
+            <span class="row__body">Appointed by the Research Executive Agency, under the authority of the European Commission, to serve as Scientific Expert.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-09">09/2025</time>
+            <span class="row__body">Our paper <a href="https://link.springer.com/article/10.1186/s12859-025-06187-0" target="_blank" rel="noopener">"Reduction of Supervision for Biomedical Knowledge Discovery"</a> with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens got accepted into the BMC Bioinformatics journal.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-07">07/2025</time>
+            <span class="row__body">Accepted an offer to join Qity as AI Solutions Architect.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-06">06/2025</time>
+            <span class="row__body">Our paper <a href="https://aclanthology.org/2025.findings-acl.615/" target="_blank" rel="noopener">"Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors"</a> with Andrei Catalin Coman, prof. Marie-Francine Moens and dr. James Henderson got accepted into <a href="https://2025.aclweb.org/" target="_blank" rel="noopener">ACL '25</a> (findings).</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-04">04/2025</time>
+            <span class="row__body">Released the pre-print of our publication <a href="https://arxiv.org/abs/2504.09582" target="_blank" rel="noopener">"Reduction of Supervision for Biomedical Knowledge Discovery"</a> with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-03">03/2025</time>
+            <span class="row__body">Officially defended my PhD publicly.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-01">01/2025</time>
+            <span class="row__body">Successfully defended my PhD privately.</span>
+          </li>
+          <li class="row">
+            <time class="row__date" datetime="2025-01">01/2025</time>
+            <span class="row__body">Accepted an offer to join EarlyTracks as Senior Data Scientist, aiming to improve the quality of Electronic Health Records.</span>
+          </li>
+        </ul>
 
-        <li class="news__item fade-in">
-          <span class="news__date">09/2025</span>
-          <span class="news__content">Our paper <a href="https://link.springer.com/article/10.1186/s12859-025-06187-0" target="_blank" rel="noopener">"Reduction of Supervision for Biomedical Knowledge Discovery"</a> with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens got accepted into the BMC Bioinformatics journal.</span>
-        </li>
+        <details class="more more--list">
+          <summary>
+            <span class="more__show">Earlier news (2018 – 2024)</span><span class="more__hide">Hide earlier news</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
 
-        <li class="news__item fade-in">
-          <span class="news__date">07/2025</span>
-          <span class="news__content">Accepted an offer to join Qity as AI Solutions Architect.</span>
-        </li>
+          <!-- 2024 -->
+          <ul class="rows">
+            <li class="row">
+              <time class="row__date" datetime="2024-11">11/2024</time>
+              <span class="row__body">Our paper <a href="https://ieeexplore.ieee.org/abstract/document/10772038" target="_blank" rel="noopener">"Enhancing Biomedical Knowledge Discovery for Diseases: An End-To-End Open-Source Framework"</a> with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens got accepted into the IEEE Access journal.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2024-07">07/2024</time>
+              <span class="row__body">Participated in OxML summer schools on health and bio AI and representation learning and generative AI, organized by AI for Global Goals in collaboration with CIFAR and the University of Oxford.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2024-06">06/2024</time>
+              <span class="row__body">Our follow-up paper <a href="https://pubmed.ncbi.nlm.nih.gov/39176807/" target="_blank" rel="noopener">"Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies"</a> with Natasha Mulligan and dr. Joao Bettencourt-Silva got accepted into <a href="https://mie2024.org/" target="_blank" rel="noopener">MIE '24</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2024-06">06/2024</time>
+              <span class="row__body">Our paper <a href="https://arxiv.org/abs/2308.14423" target="_blank" rel="noopener">"GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction"</a> with Andrei Catalin Coman, prof. Marie-Francine Moens and dr. James Henderson got accepted into <a href="https://knowledge-nlp.github.io/acl2024/" target="_blank" rel="noopener">KnowledgeNLP-ACL '24</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2024-04">04/2024</time>
+              <span class="row__body">Conducted a short research visit at <a href="https://www.idiap.ch/en" target="_blank" rel="noopener">Idiap Research Institute</a> and gave a talk on knowledge discovery.</span>
+            </li>
+          </ul>
 
-        <li class="news__item fade-in">
-          <span class="news__date">06/2025</span>
-          <span class="news__content">Our paper <a href="https://aclanthology.org/2025.findings-acl.615/" target="_blank" rel="noopener">"Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors"</a> with Andrei Catalin Coman, prof. Marie-Francine Moens and dr. James Henderson got accepted into <a href="https://2025.aclweb.org/" target="_blank" rel="noopener">ACL '25</a> (findings).</span>
-        </li>
+          <!-- 2023 -->
+          <ul class="rows">
+            <li class="row">
+              <time class="row__date" datetime="2023-10">10/2023</time>
+              <span class="row__body">Our paper <a href="https://arxiv.org/abs/2305.05640" target="_blank" rel="noopener">"Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare"</a> with Natasha Mulligan, prof. Thaddeus Stappenbeck, dr. Joao Bettencourt-Silva got accepted into <a href="https://www.k-cap.org/2023/" target="_blank" rel="noopener">K-CAP '23</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2023-09">09/2023</time>
+              <span class="row__body">Presented our paper <a href="https://link.springer.com/chapter/10.1007/978-3-031-39965-7_49" target="_blank" rel="noopener">"An Information Extraction Study: Take In Mind the Tokenization!"</a> (oral talk) at <a href="https://www.eusflat2023.eu/" target="_blank" rel="noopener">EUSFLAT '23</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2023-03">03/2023</time>
+              <span class="row__body">Our paper <a href="https://arxiv.org/pdf/2303.15100.pdf" target="_blank" rel="noopener">"An Information Extraction Study: Take In Mind the Tokenization!"</a> with prof. Marie-Francine Moens got accepted into <a href="https://www.eusflat2023.eu/" target="_blank" rel="noopener">EUSFLAT '23</a>.</span>
+            </li>
+          </ul>
 
-        <li class="news__item fade-in">
-          <span class="news__date">04/2025</span>
-          <span class="news__content">Released the pre-print of our publication <a href="https://arxiv.org/abs/2504.09582" target="_blank" rel="noopener">"Reduction of Supervision for Biomedical Knowledge Discovery"</a> with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens.</span>
-        </li>
+          <!-- 2022 -->
+          <ul class="rows">
+            <li class="row">
+              <time class="row__date" datetime="2022-11">11/2022</time>
+              <span class="row__body">Gave a talk on Person-Centric Knowledge Graph Extraction from Electronic Health Records to solve downstream tasks in "Show &amp; Tell" session of IBM Research.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2022-10">10/2022</time>
+              <span class="row__body">Submitted my first patent as the primary inventor, working in IBM Research.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2022-10">10/2022</time>
+              <span class="row__body">Heavily contributed to IBM's open-source project (<a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener">HSPO ontology</a>).</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2022-01">01/2022</time>
+              <span class="row__body">Accepted an offer to join <a href="https://research.ibm.com/labs/ireland/" target="_blank" rel="noopener">IBM Research</a> (Human-centric AI team) for a research scientist internship.</span>
+            </li>
+          </ul>
 
-        <li class="news__item fade-in">
-          <span class="news__date">03/2025</span>
-          <span class="news__content">Officially defended my PhD publicly.</span>
-        </li>
+          <!-- 2021 -->
+          <ul class="rows">
+            <li class="row">
+              <time class="row__date" datetime="2021-11">11/2021</time>
+              <span class="row__body">Presented our paper (lecture talk) about <a href="https://aclanthology.org/2021.conll-1.27.pdf" target="_blank" rel="noopener">imposing relation structure in language-model embeddings using contrastive learning</a> at <a href="https://www.conll.org/2021" target="_blank" rel="noopener">CoNLL '21</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2021-10">10/2021</time>
+              <span class="row__body">The official <a href="https://github.com/christos42/CLDR_CLNER_models" target="_blank" rel="noopener">code</a> of our paper <a href="https://arxiv.org/abs/2109.00840" target="_blank" rel="noopener">"Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"</a> has been released.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2021-09">09/2021</time>
+              <span class="row__body">Our paper <a href="https://aclanthology.org/2021.conll-1.27.pdf" target="_blank" rel="noopener">"Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"</a> with dr. James Henderson, Andrei Catalin Coman and prof. Marie-Francine Moens got accepted into <a href="https://www.conll.org/" target="_blank" rel="noopener">CoNLL '21</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2021-08">08/2021</time>
+              <span class="row__body">Presented our paper about <a href="https://arxiv.org/abs/2011.12113" target="_blank" rel="noopener">automatic denoising of resting-state fMRI using deep learning</a> at <a href="https://eusipco2021.org" target="_blank" rel="noopener">EUSIPCO '21</a>.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2021-07">07/2021</time>
+              <span class="row__body">Became member of <a href="https://www.continualai.org" target="_blank" rel="noopener">ContinualAI</a> organization.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2021-04">04/2021</time>
+              <span class="row__body">Our work with dr. Christos Chatzichristos and prof. Sabine Van Huffel on <a href="https://arxiv.org/abs/2011.12113" target="_blank" rel="noopener">automatic denoising of resting-state fMRI using deep learning</a> got accepted into <a href="https://eusipco2021.org" target="_blank" rel="noopener">EUSIPCO '21</a>.</span>
+            </li>
+          </ul>
 
-        <li class="news__item fade-in">
-          <span class="news__date">01/2025</span>
-          <span class="news__content">Successfully defended my PhD privately.</span>
-        </li>
+          <!-- 2020 & Earlier -->
+          <ul class="rows">
+            <li class="row">
+              <time class="row__date" datetime="2020-09">09/2020</time>
+              <span class="row__body">Received <a href="https://www.fwo.be" target="_blank" rel="noopener">FWO</a> Ph.D. fellowship.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2020-08">08/2020</time>
+              <span class="row__body">Graduated from KU Leuven, M.Sc. in Artificial Intelligence, with Magna Cum Laude.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2019-07">07/2019</time>
+              <span class="row__body">Received scholarship for postgraduate studies by <a href="https://www.eef.edu.gr/en" target="_blank" rel="noopener">Eugenides Foundation</a> for the academic year of 2019-2020.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2019-06">06/2019</time>
+              <span class="row__body">Received scholarship for postgraduate studies by <a href="https://www.bodossaki.gr/en/our-initiatives/scholarships/" target="_blank" rel="noopener">Bodossaki Foundation</a> for the academic year of 2019-2020.</span>
+            </li>
+            <li class="row">
+              <time class="row__date" datetime="2018-10">10/2018</time>
+              <span class="row__body">Graduated from National and Technical University of Athens, M.Eng. in Electrical and Computer Engineering, with great distinction.</span>
+            </li>
+          </ul>
+        </details>
 
-        <li class="news__item fade-in">
-          <span class="news__date">01/2025</span>
-          <span class="news__content">Accepted an offer to join EarlyTracks as Senior Data Scientist, aiming to improve the quality of Electronic Health Records.</span>
-        </li>
-
-        <li class="news__year-divider">2024</li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">11/2024</span>
-          <span class="news__content">Our paper <a href="https://ieeexplore.ieee.org/abstract/document/10772038" target="_blank" rel="noopener">"Enhancing Biomedical Knowledge Discovery for Diseases: An End-To-End Open-Source Framework"</a> with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens got accepted into the IEEE Access journal.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">07/2024</span>
-          <span class="news__content">Participated in OxML summer schools on health and bio AI and representation learning and generative AI, organized by AI for Global Goals in collaboration with CIFAR and the University of Oxford.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">06/2024</span>
-          <span class="news__content">Our follow-up paper <a href="https://pubmed.ncbi.nlm.nih.gov/39176807/" target="_blank" rel="noopener">"Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies"</a> with Natasha Mulligan and dr. Joao Bettencourt-Silva got accepted into <a href="https://mie2024.org/" target="_blank" rel="noopener">MIE '24</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">06/2024</span>
-          <span class="news__content">Our paper <a href="https://arxiv.org/abs/2308.14423" target="_blank" rel="noopener">"GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction"</a> with Andrei Catalin Coman, prof. Marie-Francine Moens and dr. James Henderson got accepted into <a href="https://knowledge-nlp.github.io/acl2024/" target="_blank" rel="noopener">KnowledgeNLP-ACL '24</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">04/2024</span>
-          <span class="news__content">Conducted a short research visit at <a href="https://www.idiap.ch/en" target="_blank" rel="noopener">Idiap Research Institute</a> and gave a talk on knowledge discovery.</span>
-        </li>
-
-        <li class="news__year-divider">2023</li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">10/2023</span>
-          <span class="news__content">Our paper <a href="https://arxiv.org/abs/2305.05640" target="_blank" rel="noopener">"Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare"</a> with Natasha Mulligan, prof. Thaddeus Stappenbeck, dr. Joao Bettencourt-Silva got accepted into <a href="https://www.k-cap.org/2023/" target="_blank" rel="noopener">K-CAP '23</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">09/2023</span>
-          <span class="news__content">Presented our paper <a href="https://link.springer.com/chapter/10.1007/978-3-031-39965-7_49" target="_blank" rel="noopener">"An Information Extraction Study: Take In Mind the Tokenization!"</a> (oral talk) at <a href="https://www.eusflat2023.eu/" target="_blank" rel="noopener">EUSFLAT '23</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">03/2023</span>
-          <span class="news__content">Our paper <a href="https://arxiv.org/pdf/2303.15100.pdf" target="_blank" rel="noopener">"An Information Extraction Study: Take In Mind the Tokenization!"</a> with prof. Marie-Francine Moens got accepted into <a href="https://www.eusflat2023.eu/" target="_blank" rel="noopener">EUSFLAT '23</a>.</span>
-        </li>
-
-        <li class="news__year-divider">2022</li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">11/2022</span>
-          <span class="news__content">Gave a talk on Person-Centric Knowledge Graph Extraction from Electronic Health Records to solve downstream tasks in "Show &amp; Tell" session of IBM Research.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">10/2022</span>
-          <span class="news__content">Submitted my first patent as the primary inventor, working in IBM Research.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">10/2022</span>
-          <span class="news__content">Heavily contributed to IBM's open-source project (<a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener">HSPO ontology</a>).</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">01/2022</span>
-          <span class="news__content">Accepted an offer to join <a href="https://research.ibm.com/labs/ireland/" target="_blank" rel="noopener">IBM Research</a> (Human-centric AI team) for a research scientist internship.</span>
-        </li>
-
-        <li class="news__year-divider">2021</li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">11/2021</span>
-          <span class="news__content">Presented our paper (lecture talk) about <a href="https://aclanthology.org/2021.conll-1.27.pdf" target="_blank" rel="noopener">imposing relation structure in language-model embeddings using contrastive learning</a> at <a href="https://www.conll.org/2021" target="_blank" rel="noopener">CoNLL '21</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">10/2021</span>
-          <span class="news__content">The official <a href="https://github.com/christos42/CLDR_CLNER_models" target="_blank" rel="noopener">code</a> of our paper <a href="https://arxiv.org/abs/2109.00840" target="_blank" rel="noopener">"Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"</a> has been released.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">09/2021</span>
-          <span class="news__content">Our paper <a href="https://aclanthology.org/2021.conll-1.27.pdf" target="_blank" rel="noopener">"Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"</a> with dr. James Henderson, Andrei Catalin Coman and prof. Marie-Francine Moens got accepted into <a href="https://www.conll.org/" target="_blank" rel="noopener">CoNLL '21</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">08/2021</span>
-          <span class="news__content">Presented our paper about <a href="https://arxiv.org/abs/2011.12113" target="_blank" rel="noopener">automatic denoising of resting-state fMRI using deep learning</a> at <a href="https://eusipco2021.org" target="_blank" rel="noopener">EUSIPCO '21</a>.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">07/2021</span>
-          <span class="news__content">Became member of <a href="https://www.continualai.org" target="_blank" rel="noopener">ContinualAI</a> organization.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">04/2021</span>
-          <span class="news__content">Our work with dr. Christos Chatzichristos and prof. Sabine Van Huffel on <a href="https://arxiv.org/abs/2011.12113" target="_blank" rel="noopener">automatic denoising of resting-state fMRI using deep learning</a> got accepted into <a href="https://eusipco2021.org" target="_blank" rel="noopener">EUSIPCO '21</a>.</span>
-        </li>
-
-        <li class="news__year-divider">2020 &amp; Earlier</li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">09/2020</span>
-          <span class="news__content">Received <a href="https://www.fwo.be" target="_blank" rel="noopener">FWO</a> Ph.D. fellowship.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">08/2020</span>
-          <span class="news__content">Graduated from KU Leuven, M.Sc. in Artificial Intelligence, with Magna Cum Laude.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">07/2019</span>
-          <span class="news__content">Received scholarship for postgraduate studies by <a href="https://www.eef.edu.gr/en" target="_blank" rel="noopener">Eugenides Foundation</a> for the academic year of 2019-2020.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">06/2019</span>
-          <span class="news__content">Received scholarship for postgraduate studies by <a href="https://www.bodossaki.gr/en/our-initiatives/scholarships/" target="_blank" rel="noopener">Bodossaki Foundation</a> for the academic year of 2019-2020.</span>
-        </li>
-
-        <li class="news__item fade-in">
-          <span class="news__date">10/2018</span>
-          <span class="news__content">Graduated from National and Technical University of Athens, M.Eng. in Electrical and Computer Engineering, with great distinction.</span>
-        </li>
-      </ul>
+      </div>
     </div>
   </section>
 
   <!-- Publications -->
-  <section id="publications" class="section section--alt">
-    <div class="container">
-      <h2 class="section__title fade-in">Publications</h2>
+  <section id="publications" class="container section">
+    <div class="block">
+      <h2 class="block__label">Publications</h2>
+      <div>
 
-      <!-- 2025 -->
-      <h3 class="pub__year fade-in">2025</h3>
+        <!-- 2025 -->
+        <ul class="rows rows--pubs">
+          <li class="row pub">
+            <span class="row__date">2025</span>
+            <div class="row__body">
+              <h3 class="pub__title">Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors</h3>
+              <p class="pub__authors">Andrei Catalin Coman, <strong>Christos Theodoropoulos</strong>, Marie-Francine Moens, James Henderson</p>
+              <p class="pub__meta">
+                <span class="pub__venue">ACL 2025 (Findings)</span>
+                <span class="pub__links">
+                  <a href="https://aclanthology.org/2025.findings-acl.615/" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://arxiv.org/abs/2408.06778" target="_blank" rel="noopener">Pre-print</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">Reduction of Supervision for Biomedical Knowledge Discovery</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Andrei Catalin Coman, James Henderson, Marie-Francine Moens</p>
+              <p class="pub__meta">
+                <span class="pub__venue">BMC Bioinformatics</span>
+                <span class="pub__links">
+                  <a href="https://link.springer.com/article/10.1186/s12859-025-06187-0" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://arxiv.org/abs/2504.09582" target="_blank" rel="noopener">Pre-print</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">Deep Learning Models for the Extraction of Knowledge from Text</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Marie-Francine Moens (Supervisor), Matthew Blaschko (Supervisor)</p>
+              <p class="pub__meta">
+                <span class="pub__venue">PhD Dissertation</span>
+                <span class="pub__links">
+                  <a href="https://lirias.kuleuven.be/4219101&lang=en" target="_blank" rel="noopener">Publication</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">Learning relations in multi-relational graphs in graph neural networks</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Marco Luca Sbodio, Natalia Mulligan, Joao H Bettencourt-Silva</p>
+              <p class="pub__meta">
+                <span class="pub__venue">U.S. Patent Office</span>
+                <span class="pub__links">
+                  <a href="https://patentimages.storage.googleapis.com/30/1d/1b/230ee0875ab278/US20250068888A1.pdf" target="_blank" rel="noopener">PDF</a>
+                </span>
+              </p>
+            </div>
+          </li>
+        </ul>
 
-      <div class="pub__item fade-in">
-        <div class="pub__title">Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors</div>
-        <div class="pub__authors">Andrei Catalin Coman, <strong>Christos Theodoropoulos</strong>, Marie-Francine Moens, James Henderson</div>
-        <div class="pub__venue">ACL 2025 (Findings)</div>
-        <div class="pub__links">
-          <a href="https://aclanthology.org/2025.findings-acl.615/" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://arxiv.org/abs/2408.06778" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-        </div>
-      </div>
+        <!-- 2024 -->
+        <ul class="rows rows--pubs">
+          <li class="row pub">
+            <span class="row__date">2024</span>
+            <div class="row__body">
+              <h3 class="pub__title">Enhancing Biomedical Knowledge Discovery for Diseases: An End-To-End Open-Source Framework</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Andrei Catalin Coman, James Henderson, Marie-Francine Moens</p>
+              <p class="pub__meta">
+                <span class="pub__venue">IEEE Access</span>
+                <span class="pub__links">
+                  <a href="https://ieeexplore.ieee.org/abstract/document/10772038" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://arxiv.org/abs/2407.13492" target="_blank" rel="noopener">Pre-print</a>
+                  <a href="https://github.com/christos42/Enhancing-Biomedical-Knowledge-Discovery-for-Diseases" target="_blank" rel="noopener">Code</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Natasha Mulligan, Joao Bettencourt-Silva</p>
+              <p class="pub__meta">
+                <span class="pub__venue">MIE 2024, 34th Medical Informatics Europe Conference</span>
+                <span class="pub__links">
+                  <a href="https://pubmed.ncbi.nlm.nih.gov/39176807/" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://arxiv.org/abs/2408.15294" target="_blank" rel="noopener">Pre-print</a>
+                  <a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener">Code</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction</h3>
+              <p class="pub__authors">Andrei Catalin Coman, <strong>Christos Theodoropoulos</strong>, Marie-Francine Moens, James Henderson</p>
+              <p class="pub__meta">
+                <span class="pub__venue">ACL 2024, 3rd Workshop on Knowledge Augmented Methods for NLP</span>
+                <span class="pub__links">
+                  <a href="https://aclanthology.org/2024.knowledgenlp-1.1/" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://www.researchgate.net/publication/373451636_GADePo_Graph-Assisted_Declarative_Pooling_Transformers_for_Document-Level_Relation_Extraction" target="_blank" rel="noopener">Pre-print</a>
+                </span>
+              </p>
+            </div>
+          </li>
+        </ul>
 
-      <div class="pub__item fade-in">
-        <div class="pub__title">Reduction of Supervision for Biomedical Knowledge Discovery</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Andrei Catalin Coman, James Henderson, Marie-Francine Moens</div>
-        <div class="pub__venue">BMC Bioinformatics</div>
-        <div class="pub__links">
-          <a href="https://link.springer.com/article/10.1186/s12859-025-06187-0" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://arxiv.org/abs/2504.09582" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-        </div>
-      </div>
+        <!-- 2023 -->
+        <ul class="rows rows--pubs">
+          <li class="row pub">
+            <span class="row__date">2023</span>
+            <div class="row__body">
+              <h3 class="pub__title">Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Natasha Mulligan, Thaddeus Stappenbeck, Joao Bettencourt-Silva</p>
+              <p class="pub__meta">
+                <span class="pub__venue">K-CAP 2023, 12th Knowledge Capture Conference</span>
+                <span class="pub__links">
+                  <a href="https://dl.acm.org/doi/10.1145/3587259.3627545" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://www.researchgate.net/publication/370633806_Representation_Learning_for_Person_or_Entity-centric_Knowledge_Graphs_An_Application_in_Healthcare" target="_blank" rel="noopener">Pre-print</a>
+                  <a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener">Code</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">An Information Extraction Study: Take In Mind the Tokenization!</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Marie-Francine Moens</p>
+              <p class="pub__meta">
+                <span class="pub__venue">EUSFLAT 2023, 13th Conference of the European Society for Fuzzy Logic and Technology</span>
+                <span class="pub__links">
+                  <a href="https://link.springer.com/chapter/10.1007/978-3-031-39965-7_49" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://www.researchgate.net/publication/369557452_An_Information_Extraction_Study_Take_In_Mind_the_Tokenization" target="_blank" rel="noopener">Pre-print</a>
+                  <a href="https://github.com/christos42/inductive_bias_IE" target="_blank" rel="noopener">Code</a>
+                </span>
+              </p>
+            </div>
+          </li>
+        </ul>
 
-      <div class="pub__item fade-in">
-        <div class="pub__title">Deep Learning Models for the Extraction of Knowledge from Text</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Marie-Francine Moens (Supervisor), Matthew Blaschko (Supervisor)</div>
-        <div class="pub__venue">PhD Dissertation</div>
-        <div class="pub__links">
-          <a href="https://lirias.kuleuven.be/4219101&lang=en" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-book"></i> Publication</a>
-        </div>
-      </div>
+        <!-- 2021 -->
+        <ul class="rows rows--pubs">
+          <li class="row pub">
+            <span class="row__date">2021</span>
+            <div class="row__body">
+              <h3 class="pub__title">Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, James Henderson, Andrei Catalin Coman, Marie-Francine Moens</p>
+              <p class="pub__meta">
+                <span class="pub__venue">CoNLL 2021, SIGNLL Conference on Computational Natural Language Learning</span>
+                <span class="pub__links">
+                  <a href="https://aclanthology.org/2021.conll-1.27.pdf" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://arxiv.org/abs/2109.00840v1" target="_blank" rel="noopener">Pre-print</a>
+                  <a href="https://github.com/christos42/CLDR_CLNER_models" target="_blank" rel="noopener">Code</a>
+                  <a href="https://www.youtube.com/watch?v=IoL3BaGW56g" target="_blank" rel="noopener">Video</a>
+                </span>
+              </p>
+            </div>
+          </li>
+          <li class="row pub">
+            <span class="row__date" aria-hidden="true"></span>
+            <div class="row__body">
+              <h3 class="pub__title">Automatic artifact removal of resting-state fMRI with Deep Neural Networks</h3>
+              <p class="pub__authors"><strong>Christos Theodoropoulos</strong>, Christos Chatzichristos, Sabine Van Huffel</p>
+              <p class="pub__meta">
+                <span class="pub__venue">EUSIPCO 2021, 29th European Signal Processing Conference</span>
+                <span class="pub__links">
+                  <a href="https://ieeexplore.ieee.org/abstract/document/9616349" target="_blank" rel="noopener">PDF</a>
+                  <a href="https://arxiv.org/abs/2011.12113" target="_blank" rel="noopener">Pre-print</a>
+                </span>
+              </p>
+            </div>
+          </li>
+        </ul>
 
-      <div class="pub__item fade-in">
-        <div class="pub__title">Learning relations in multi-relational graphs in graph neural networks</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Marco Luca Sbodio, Natalia Mulligan, Joao H Bettencourt-Silva</div>
-        <div class="pub__venue">U.S. Patent Office</div>
-        <div class="pub__links">
-          <a href="https://patentimages.storage.googleapis.com/30/1d/1b/230ee0875ab278/US20250068888A1.pdf" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-        </div>
-      </div>
-
-      <!-- 2024 -->
-      <h3 class="pub__year fade-in">2024</h3>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">Enhancing Biomedical Knowledge Discovery for Diseases: An End-To-End Open-Source Framework</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Andrei Catalin Coman, James Henderson, Marie-Francine Moens</div>
-        <div class="pub__venue">IEEE Access</div>
-        <div class="pub__links">
-          <a href="https://ieeexplore.ieee.org/abstract/document/10772038" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://arxiv.org/abs/2407.13492" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-          <a href="https://github.com/christos42/Enhancing-Biomedical-Knowledge-Discovery-for-Diseases" target="_blank" rel="noopener" class="pub__link"><i class="fa-brands fa-github"></i> Code</a>
-        </div>
-      </div>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Natasha Mulligan, Joao Bettencourt-Silva</div>
-        <div class="pub__venue">MIE 2024, 34th Medical Informatics Europe Conference</div>
-        <div class="pub__links">
-          <a href="https://pubmed.ncbi.nlm.nih.gov/39176807/" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://arxiv.org/abs/2408.15294" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-          <a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener" class="pub__link"><i class="fa-brands fa-github"></i> Code</a>
-        </div>
-      </div>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction</div>
-        <div class="pub__authors">Andrei Catalin Coman, <strong>Christos Theodoropoulos</strong>, Marie-Francine Moens, James Henderson</div>
-        <div class="pub__venue">ACL 2024, 3rd Workshop on Knowledge Augmented Methods for NLP</div>
-        <div class="pub__links">
-          <a href="https://aclanthology.org/2024.knowledgenlp-1.1/" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://www.researchgate.net/publication/373451636_GADePo_Graph-Assisted_Declarative_Pooling_Transformers_for_Document-Level_Relation_Extraction" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-        </div>
-      </div>
-
-      <!-- 2023 -->
-      <h3 class="pub__year fade-in">2023</h3>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Natasha Mulligan, Thaddeus Stappenbeck, Joao Bettencourt-Silva</div>
-        <div class="pub__venue">K-CAP 2023, 12th Knowledge Capture Conference</div>
-        <div class="pub__links">
-          <a href="https://dl.acm.org/doi/10.1145/3587259.3627545" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://www.researchgate.net/publication/370633806_Representation_Learning_for_Person_or_Entity-centric_Knowledge_Graphs_An_Application_in_Healthcare" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-          <a href="https://github.com/IBM/hspo-ontology" target="_blank" rel="noopener" class="pub__link"><i class="fa-brands fa-github"></i> Code</a>
-        </div>
-      </div>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">An Information Extraction Study: Take In Mind the Tokenization!</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Marie-Francine Moens</div>
-        <div class="pub__venue">EUSFLAT 2023, 13th Conference of the European Society for Fuzzy Logic and Technology</div>
-        <div class="pub__links">
-          <a href="https://link.springer.com/chapter/10.1007/978-3-031-39965-7_49" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://www.researchgate.net/publication/369557452_An_Information_Extraction_Study_Take_In_Mind_the_Tokenization" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-          <a href="https://github.com/christos42/inductive_bias_IE" target="_blank" rel="noopener" class="pub__link"><i class="fa-brands fa-github"></i> Code</a>
-        </div>
-      </div>
-
-      <!-- 2021 -->
-      <h3 class="pub__year fade-in">2021</h3>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, James Henderson, Andrei Catalin Coman, Marie-Francine Moens</div>
-        <div class="pub__venue">CoNLL 2021, SIGNLL Conference on Computational Natural Language Learning</div>
-        <div class="pub__links">
-          <a href="https://aclanthology.org/2021.conll-1.27.pdf" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://arxiv.org/abs/2109.00840v1" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-          <a href="https://github.com/christos42/CLDR_CLNER_models" target="_blank" rel="noopener" class="pub__link"><i class="fa-brands fa-github"></i> Code</a>
-          <a href="https://www.youtube.com/watch?v=IoL3BaGW56g" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-video"></i> Video</a>
-        </div>
-      </div>
-
-      <div class="pub__item fade-in">
-        <div class="pub__title">Automatic artifact removal of resting-state fMRI with Deep Neural Networks</div>
-        <div class="pub__authors"><strong>Christos Theodoropoulos</strong>, Christos Chatzichristos, Sabine Van Huffel</div>
-        <div class="pub__venue">EUSIPCO 2021, 29th European Signal Processing Conference</div>
-        <div class="pub__links">
-          <a href="https://ieeexplore.ieee.org/abstract/document/9616349" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-pdf"></i> PDF</a>
-          <a href="https://arxiv.org/abs/2011.12113" target="_blank" rel="noopener" class="pub__link"><i class="fa-solid fa-file-lines"></i> Pre-print</a>
-        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="section contact">
-    <div class="container">
-      <h2 class="section__title fade-in">Contact</h2>
-
-      <div class="contact__grid fade-in">
-        <div>
-          <div class="contact__name-greek">Christos Theodoropoulos</div>
-          <div class="contact__item">
-            <i class="fa-solid fa-briefcase"></i>
-            <span><strong>x</strong>@qity.be, where <strong>x</strong> = christos.theodoropoulos</span>
-          </div>
-          <div class="contact__item">
-            <i class="fa-solid fa-envelope"></i>
-            <span><strong>y</strong>@pm.me, where <strong>y</strong> = theodoropoulos.christos</span>
-          </div>
-          <div class="contact__item">
-            <i class="fa-solid fa-location-dot"></i>
-            <span>Oudenaardsesteenweg 256, 9420 Erpe-Mere, Belgium</span>
-          </div>
+  <section id="contact" class="container section">
+    <div class="block">
+      <h2 class="block__label">Contact</h2>
+      <dl class="rows rows--wide">
+        <div class="row">
+          <dt class="row__date">Work</dt>
+          <dd class="row__body"><strong>x</strong>@vib.be, where <strong>x</strong> = christos.theodoropoulos</dd>
         </div>
-        <div class="contact__pronunciation">
-          <p>My first name (<strong><a href="https://en.wikipedia.org/wiki/Christos_(given_name)" target="_blank" rel="noopener">Christos</a></strong>) is pronounced as:</p>
-          <audio controls>
-            <source src="pronounce/christos.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-          </audio>
+        <div class="row">
+          <dt class="row__date">Personal</dt>
+          <dd class="row__body"><strong>y</strong>@pm.me, where <strong>y</strong> = theodoropoulos.christos</dd>
         </div>
-      </div>
+        <div class="row">
+          <dt class="row__date">Address</dt>
+          <dd class="row__body">
+            <address>
+              Ghb - Onderwijs en Navorsing 6 (ON6)<br>
+              Gasthuisberg<br>
+              ON6 Herestraat<br>
+              3000 Leuven, Belgium<br>
+              Gebouwnummer: 402-28
+            </address>
+          </dd>
+        </div>
+        <div class="row">
+          <dt class="row__date">Pronunciation</dt>
+          <dd class="row__body">
+            My first name (<a href="https://en.wikipedia.org/wiki/Christos_(given_name)" target="_blank" rel="noopener">Christos</a>) is pronounced as:
+            <a href="pronounce/christos.mp3" class="listen" id="pronounce-link">
+              <svg class="icon icon--solid" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+              Listen
+            </a>
+          </dd>
+        </div>
+      </dl>
     </div>
   </section>
 
@@ -670,23 +750,14 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer__inner">
-        <span class="footer__copyright">&copy; 2026 Christos Theodoropoulos</span>
-        <ul class="footer__social">
-          <li><a href="https://www.linkedin.com/in/christostheodoropoulos/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
-          <li><a href="https://scholar.google.gr/citations?user=AltQgHgAAAAJ&hl=en&authuser=1" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a></li>
-          <li><a href="https://github.com/christos42" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a></li>
-          <li><a href="#contact" class="email-link" data-user="theodoropoulos.christos" data-domain="pm.me" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></li>
-        </ul>
-      </div>
+    <div class="container footer__inner">
+      <span>&copy; 2026 Christos Theodoropoulos</span>
+      <a href="#page-top" class="arrow-link">
+        Back to top
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
     </div>
   </footer>
-
-  <!-- Back to Top -->
-  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-    <i class="fa-solid fa-arrow-up"></i>
-  </button>
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
