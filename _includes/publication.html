@@ -1,0 +1,32 @@
+{%- comment -%}
+  One publication row.
+  pub        an entry from _data/publications.yml
+  label      text for the left column (a year, "Thesis", ...); "" leaves it blank
+  show_year  append the year to the venue (used when the label is not the year)
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- assign me = "<strong>" | append: site.author | append: "</strong>" -%}
+          <li class="row item">
+            <span class="row__date"{% if include.label == "" %} aria-hidden="true"{% endif %}>{{ include.label }}</span>
+            <div class="row__body">
+              <h3 class="item__title">{{ pub.title | escape }}</h3>
+              <p class="item__authors">{{ pub.authors | escape | replace: site.author, me }}</p>
+              <p class="item__meta">
+                <span class="item__venue">{{ pub.venue | escape }}{% if include.show_year %}, {{ pub.year }}{% endif %}</span>
+                <span class="item__links">
+                  {%- for link in pub.links %}
+                  <a href="{{ link[1] | escape }}" target="_blank" rel="noopener">{{ link[0] | escape }}</a>
+                  {%- endfor %}
+                  {%- if pub.bibtex %}
+                  <button type="button" class="bib-toggle" aria-expanded="false">BibTeX</button>
+                  {%- endif %}
+                </span>
+              </p>
+              {%- if pub.bibtex %}
+              <div class="bib" hidden>
+                <pre class="bib__code">{{ pub.bibtex | strip | escape }}</pre>
+                <button type="button" class="bib__copy">Copy</button>
+              </div>
+              {%- endif %}
+            </div>
+          </li>

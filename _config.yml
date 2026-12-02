@@ -1,0 +1,13 @@
+# GitHub Pages builds this site with Jekyll on every push.
+# The news and publication lists live in _data/; index.html loops over them.
+
+title: Christos Theodoropoulos
+author: Christos Theodoropoulos   # this name is shown in bold in author lists
+url: https://christos42.github.io
+
+exclude:
+  - README.md
+
+kramdown:
+  # Keep quotes and apostrophes exactly as typed in _data/news.yml
+  smart_quotes: apos,apos,quot,quot

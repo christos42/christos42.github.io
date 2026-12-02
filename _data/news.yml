@@ -1,0 +1,146 @@
+# News, newest first. The page shows the two most recent years and folds the
+# rest under "Earlier news".
+#
+# To add an item, put three lines at the top of the list:
+#
+#   - date: 01/2027
+#     text: >-
+#       What happened, with [a link](https://example.org) if you want one.
+#
+# `date` is MM/YYYY. `text` is Markdown, so links are [label](url).
+
+- date: 10/2026
+  text: >-
+    Joined [VIB](https://vib.be/en#/) as Member of Technical Staff, AI Expert, aiming to serve the research of Life Sciences.
+
+- date: 09/2026
+  text: >-
+    [Qity](https://www.qity.be/) released [Design Control for Jira](https://marketplace.atlassian.com/apps/3860314837/design-control-for-jira?hosting=cloud&tab=overview) in Atlassian's Marketplace, where I led the development of the AI Agent.
+
+- date: 08/2026
+  text: >-
+    [Qity](https://www.qity.be/) released [Quality Events for Jira](https://marketplace.atlassian.com/apps/3669831043/quality-events-for-jira?hosting=cloud&tab=overview) in Atlassian's Marketplace, where I led the development of the AI Agent.
+
+- date: 10/2025
+  text: >-
+    Appointed by the Research Executive Agency, under the authority of the European Commission, to serve as Scientific Expert.
+
+- date: 09/2025
+  text: >-
+    Our paper ["Reduction of Supervision for Biomedical Knowledge Discovery"](https://link.springer.com/article/10.1186/s12859-025-06187-0) with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens got accepted into the BMC Bioinformatics journal.
+
+- date: 07/2025
+  text: >-
+    Accepted an offer to join Qity as AI Solutions Architect.
+
+- date: 06/2025
+  text: >-
+    Our paper ["Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors"](https://aclanthology.org/2025.findings-acl.615/) with Andrei Catalin Coman, prof. Marie-Francine Moens and dr. James Henderson got accepted into [ACL '25](https://2025.aclweb.org/) (findings).
+
+- date: 04/2025
+  text: >-
+    Released the pre-print of our publication ["Reduction of Supervision for Biomedical Knowledge Discovery"](https://arxiv.org/abs/2504.09582) with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens.
+
+- date: 03/2025
+  text: >-
+    Officially defended my PhD publicly.
+
+- date: 01/2025
+  text: >-
+    Successfully defended my PhD privately.
+
+- date: 01/2025
+  text: >-
+    Accepted an offer to join EarlyTracks as Senior Data Scientist, aiming to improve the quality of Electronic Health Records.
+
+- date: 11/2024
+  text: >-
+    Our paper ["Enhancing Biomedical Knowledge Discovery for Diseases: An End-To-End Open-Source Framework"](https://ieeexplore.ieee.org/abstract/document/10772038) with Andrei Catalin Coman, dr. James Henderson, and prof. Marie-Francine Moens got accepted into the IEEE Access journal.
+
+- date: 07/2024
+  text: >-
+    Participated in OxML summer schools on health and bio AI and representation learning and generative AI, organized by AI for Global Goals in collaboration with CIFAR and the University of Oxford.
+
+- date: 06/2024
+  text: >-
+    Our follow-up paper ["Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies"](https://pubmed.ncbi.nlm.nih.gov/39176807/) with Natasha Mulligan and dr. Joao Bettencourt-Silva got accepted into [MIE '24](https://mie2024.org/).
+
+- date: 06/2024
+  text: >-
+    Our paper ["GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction"](https://arxiv.org/abs/2308.14423) with Andrei Catalin Coman, prof. Marie-Francine Moens and dr. James Henderson got accepted into [KnowledgeNLP-ACL '24](https://knowledge-nlp.github.io/acl2024/).
+
+- date: 04/2024
+  text: >-
+    Conducted a short research visit at [Idiap Research Institute](https://www.idiap.ch/en) and gave a talk on knowledge discovery.
+
+- date: 10/2023
+  text: >-
+    Our paper ["Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare"](https://arxiv.org/abs/2305.05640) with Natasha Mulligan, prof. Thaddeus Stappenbeck, dr. Joao Bettencourt-Silva got accepted into [K-CAP '23](https://www.k-cap.org/2023/).
+
+- date: 09/2023
+  text: >-
+    Presented our paper ["An Information Extraction Study: Take In Mind the Tokenization!"](https://link.springer.com/chapter/10.1007/978-3-031-39965-7_49) (oral talk) at [EUSFLAT '23](https://www.eusflat2023.eu/).
+
+- date: 03/2023
+  text: >-
+    Our paper ["An Information Extraction Study: Take In Mind the Tokenization!"](https://arxiv.org/pdf/2303.15100.pdf) with prof. Marie-Francine Moens got accepted into [EUSFLAT '23](https://www.eusflat2023.eu/).
+
+- date: 11/2022
+  text: >-
+    Gave a talk on Person-Centric Knowledge Graph Extraction from Electronic Health Records to solve downstream tasks in "Show & Tell" session of IBM Research.
+
+- date: 10/2022
+  text: >-
+    Submitted my first patent as the primary inventor, working in IBM Research.
+
+- date: 10/2022
+  text: >-
+    Heavily contributed to IBM's open-source project ([HSPO ontology](https://github.com/IBM/hspo-ontology)).
+
+- date: 01/2022
+  text: >-
+    Accepted an offer to join [IBM Research](https://research.ibm.com/labs/ireland/) (Human-centric AI team) for a research scientist internship.
+
+- date: 11/2021
+  text: >-
+    Presented our paper (lecture talk) about [imposing relation structure in language-model embeddings using contrastive learning](https://aclanthology.org/2021.conll-1.27.pdf) at [CoNLL '21](https://www.conll.org/2021).
+
+- date: 10/2021
+  text: >-
+    The official [code](https://github.com/christos42/CLDR_CLNER_models) of our paper ["Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"](https://arxiv.org/abs/2109.00840) has been released.
+
+- date: 09/2021
+  text: >-
+    Our paper ["Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"](https://aclanthology.org/2021.conll-1.27.pdf) with dr. James Henderson, Andrei Catalin Coman and prof. Marie-Francine Moens got accepted into [CoNLL '21](https://www.conll.org/).
+
+- date: 08/2021
+  text: >-
+    Presented our paper about [automatic denoising of resting-state fMRI using deep learning](https://arxiv.org/abs/2011.12113) at [EUSIPCO '21](https://eusipco2021.org).
+
+- date: 07/2021
+  text: >-
+    Became member of [ContinualAI](https://www.continualai.org) organization.
+
+- date: 04/2021
+  text: >-
+    Our work with dr. Christos Chatzichristos and prof. Sabine Van Huffel on [automatic denoising of resting-state fMRI using deep learning](https://arxiv.org/abs/2011.12113) got accepted into [EUSIPCO '21](https://eusipco2021.org).
+
+- date: 09/2020
+  text: >-
+    Received [FWO](https://www.fwo.be) Ph.D. fellowship.
+
+- date: 08/2020
+  text: >-
+    Graduated from KU Leuven, M.Sc. in Artificial Intelligence, with Magna Cum Laude.
+
+- date: 07/2019
+  text: >-
+    Received scholarship for postgraduate studies by [Eugenides Foundation](https://www.eef.edu.gr/en) for the academic year of 2019-2020.
+
+- date: 06/2019
+  text: >-
+    Received scholarship for postgraduate studies by [Bodossaki Foundation](https://www.bodossaki.gr/en/our-initiatives/scholarships/) for the academic year of 2019-2020.
+
+- date: 10/2018
+  text: >-
+    Graduated from National and Technical University of Athens, M.Eng. in Electrical and Computer Engineering, with great distinction.

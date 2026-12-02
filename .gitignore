@@ -19,3 +19,8 @@ node_modules/
 # Environment / secrets
 .env
 .env.*
+
+# Jekyll (local builds)
+_site/
+.jekyll-cache/
+.sass-cache/

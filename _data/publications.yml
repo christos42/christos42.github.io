@@ -1,0 +1,246 @@
+# Publications, newest first. Papers are grouped by `year` on the page; entries
+# with `kind: thesis` or `kind: patent` are listed separately below the papers.
+#
+# To add a paper, copy a block to the top and edit it:
+#
+#   - title: "Title of the paper"
+#     authors: "First Author, Christos Theodoropoulos, Last Author"
+#     venue: "Conference or journal"
+#     year: 2027
+#     links:
+#       PDF: https://example.org/paper.pdf
+#       Code: https://github.com/...
+#     bibtex: |
+#       @inproceedings{key,
+#         ...
+#       }
+#
+# `links` can hold any labels you like (PDF, Pre-print, Code, Video, ...).
+# `bibtex` is optional; it feeds the BibTeX button and publications.bib.
+
+- title: "Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors"
+  authors: "Andrei Catalin Coman, Christos Theodoropoulos, Marie-Francine Moens, James Henderson"
+  venue: "ACL 2025 (Findings)"
+  year: 2025
+  links:
+    PDF: https://aclanthology.org/2025.findings-acl.615/
+    Pre-print: https://arxiv.org/abs/2408.06778
+  bibtex: |
+    @inproceedings{coman-etal-2025-fast,
+      title     = {Fast-and-Frugal Text-Graph Transformers are Effective Link Predictors},
+      author    = {Coman, Andrei C. and Theodoropoulos, Christos and Moens, Marie-Francine and Henderson, James},
+      booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
+      month     = jul,
+      year      = {2025},
+      address   = {Vienna, Austria},
+      publisher = {Association for Computational Linguistics},
+      pages     = {11828--11841},
+      doi       = {10.18653/v1/2025.findings-acl.615},
+      url       = {https://aclanthology.org/2025.findings-acl.615/}
+    }
+
+- title: "Reduction of Supervision for Biomedical Knowledge Discovery"
+  authors: "Christos Theodoropoulos, Andrei Catalin Coman, James Henderson, Marie-Francine Moens"
+  venue: "BMC Bioinformatics"
+  year: 2025
+  links:
+    PDF: https://link.springer.com/article/10.1186/s12859-025-06187-0
+    Pre-print: https://arxiv.org/abs/2504.09582
+  bibtex: |
+    @article{theodoropoulos-etal-2025-reduction,
+      title     = {Reduction of supervision for biomedical knowledge discovery},
+      author    = {Theodoropoulos, Christos and Coman, Andrei Catalin and Henderson, James and Moens, Marie-Francine},
+      journal   = {BMC Bioinformatics},
+      volume    = {26},
+      number    = {1},
+      year      = {2025},
+      publisher = {Springer Science and Business Media LLC},
+      issn      = {1471-2105},
+      doi       = {10.1186/s12859-025-06187-0},
+      url       = {https://doi.org/10.1186/s12859-025-06187-0}
+    }
+
+- title: "Deep Learning Models for the Extraction of Knowledge from Text"
+  authors: "Christos Theodoropoulos, Marie-Francine Moens (Supervisor), Matthew Blaschko (Supervisor)"
+  venue: "PhD Dissertation"
+  year: 2025
+  kind: thesis
+  links:
+    Publication: https://lirias.kuleuven.be/4219101&lang=en
+  bibtex: |
+    @phdthesis{theodoropoulos-2025-deep,
+      title  = {Deep Learning Models for the Extraction of Knowledge from Text},
+      author = {Theodoropoulos, Christos},
+      school = {KU Leuven},
+      year   = {2025},
+      url    = {https://lirias.kuleuven.be/4219101&lang=en}
+    }
+
+- title: "Learning relations in multi-relational graphs in graph neural networks"
+  authors: "Christos Theodoropoulos, Marco Luca Sbodio, Natalia Mulligan, Joao H Bettencourt-Silva"
+  venue: "U.S. Patent Office"
+  year: 2025
+  kind: patent
+  links:
+    PDF: https://patentimages.storage.googleapis.com/30/1d/1b/230ee0875ab278/US20250068888A1.pdf
+  bibtex: |
+    @misc{theodoropoulos-etal-2025-learning,
+      title  = {Learning relations in multi-relational graphs in graph neural networks},
+      author = {Theodoropoulos, Christos and Sbodio, Marco Luca and Mulligan, Natalia and Bettencourt-Silva, Joao H.},
+      year   = {2025},
+      note   = {U.S. Patent Application US20250068888A1},
+      url    = {https://patentimages.storage.googleapis.com/30/1d/1b/230ee0875ab278/US20250068888A1.pdf}
+    }
+
+- title: "Enhancing Biomedical Knowledge Discovery for Diseases: An End-To-End Open-Source Framework"
+  authors: "Christos Theodoropoulos, Andrei Catalin Coman, James Henderson, Marie-Francine Moens"
+  venue: "IEEE Access"
+  year: 2024
+  links:
+    PDF: https://ieeexplore.ieee.org/abstract/document/10772038
+    Pre-print: https://arxiv.org/abs/2407.13492
+    Code: https://github.com/christos42/Enhancing-Biomedical-Knowledge-Discovery-for-Diseases
+  bibtex: |
+    @article{theodoropoulos-etal-2024-enhancing,
+      title     = {Enhancing Biomedical Knowledge Discovery for Diseases: An Open-Source Framework Applied on {R}ett Syndrome and {A}lzheimer's Disease},
+      author    = {Theodoropoulos, Christos and Coman, Andrei Catalin and Henderson, James and Moens, Marie-Francine},
+      journal   = {IEEE Access},
+      volume    = {12},
+      pages     = {180652--180673},
+      year      = {2024},
+      publisher = {Institute of Electrical and Electronics Engineers (IEEE)},
+      issn      = {2169-3536},
+      doi       = {10.1109/ACCESS.2024.3509714},
+      url       = {https://doi.org/10.1109/ACCESS.2024.3509714}
+    }
+
+- title: "Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies"
+  authors: "Christos Theodoropoulos, Natasha Mulligan, Joao Bettencourt-Silva"
+  venue: "MIE 2024, 34th Medical Informatics Europe Conference"
+  year: 2024
+  links:
+    PDF: https://pubmed.ncbi.nlm.nih.gov/39176807/
+    Pre-print: https://arxiv.org/abs/2408.15294
+    Code: https://github.com/IBM/hspo-ontology
+  bibtex: |
+    @incollection{theodoropoulos-etal-2024-evaluating,
+      title     = {Evaluating the Predictive Features of Person-Centric Knowledge Graph Embeddings: Unfolding Ablation Studies},
+      author    = {Theodoropoulos, Christos and Mulligan, Natasha and Bettencourt-Silva, Joao},
+      booktitle = {Digital Health and Informatics Innovations for Sustainable Health Care Systems},
+      series    = {Studies in Health Technology and Informatics},
+      month     = aug,
+      year      = {2024},
+      publisher = {IOS Press},
+      isbn      = {9781643685335},
+      issn      = {1879-8365},
+      doi       = {10.3233/SHTI240479},
+      url       = {https://doi.org/10.3233/SHTI240479}
+    }
+
+- title: "GADePo: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction"
+  authors: "Andrei Catalin Coman, Christos Theodoropoulos, Marie-Francine Moens, James Henderson"
+  venue: "ACL 2024, 3rd Workshop on Knowledge Augmented Methods for NLP"
+  year: 2024
+  links:
+    PDF: https://aclanthology.org/2024.knowledgenlp-1.1/
+    Pre-print: https://www.researchgate.net/publication/373451636_GADePo_Graph-Assisted_Declarative_Pooling_Transformers_for_Document-Level_Relation_Extraction
+  bibtex: |
+    @inproceedings{coman-etal-2024-gadepo,
+      title     = {{GAD}e{P}o: Graph-Assisted Declarative Pooling Transformers for Document-Level Relation Extraction},
+      author    = {Coman, Andrei C. and Theodoropoulos, Christos and Moens, Marie-Francine and Henderson, James},
+      booktitle = {Proceedings of the 3rd Workshop on Knowledge Augmented Methods for {NLP}},
+      month     = aug,
+      year      = {2024},
+      address   = {Bangkok, Thailand},
+      publisher = {Association for Computational Linguistics},
+      pages     = {1--14},
+      doi       = {10.18653/v1/2024.knowledgenlp-1.1},
+      url       = {https://aclanthology.org/2024.knowledgenlp-1.1/}
+    }
+
+- title: "Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare"
+  authors: "Christos Theodoropoulos, Natasha Mulligan, Thaddeus Stappenbeck, Joao Bettencourt-Silva"
+  venue: "K-CAP 2023, 12th Knowledge Capture Conference"
+  year: 2023
+  links:
+    PDF: https://dl.acm.org/doi/10.1145/3587259.3627545
+    Pre-print: https://www.researchgate.net/publication/370633806_Representation_Learning_for_Person_or_Entity-centric_Knowledge_Graphs_An_Application_in_Healthcare
+    Code: https://github.com/IBM/hspo-ontology
+  bibtex: |
+    @inproceedings{theodoropoulos-etal-2023-representation,
+      title     = {Representation Learning for Person or Entity-Centric Knowledge Graphs: An Application in Healthcare},
+      author    = {Theodoropoulos, Christos and Mulligan, Natalia and Stappenbeck, Thaddeus and Bettencourt-Silva, Joao},
+      booktitle = {Proceedings of the 12th Knowledge Capture Conference 2023},
+      series    = {K-CAP '23},
+      month     = dec,
+      year      = {2023},
+      publisher = {ACM},
+      pages     = {225--233},
+      doi       = {10.1145/3587259.3627545},
+      url       = {https://doi.org/10.1145/3587259.3627545}
+    }
+
+- title: "An Information Extraction Study: Take In Mind the Tokenization!"
+  authors: "Christos Theodoropoulos, Marie-Francine Moens"
+  venue: "EUSFLAT 2023, 13th Conference of the European Society for Fuzzy Logic and Technology"
+  year: 2023
+  links:
+    PDF: https://link.springer.com/chapter/10.1007/978-3-031-39965-7_49
+    Pre-print: https://www.researchgate.net/publication/369557452_An_Information_Extraction_Study_Take_In_Mind_the_Tokenization
+    Code: https://github.com/christos42/inductive_bias_IE
+  bibtex: |
+    @incollection{theodoropoulos-moens-2023-information,
+      title     = {An Information Extraction Study: Take in Mind the Tokenization!},
+      author    = {Theodoropoulos, Christos and Moens, Marie-Francine},
+      booktitle = {Fuzzy Logic and Technology, and Aggregation Operators},
+      year      = {2023},
+      publisher = {Springer Nature Switzerland},
+      pages     = {593--606},
+      isbn      = {9783031399657},
+      issn      = {1611-3349},
+      doi       = {10.1007/978-3-031-39965-7_49},
+      url       = {https://doi.org/10.1007/978-3-031-39965-7_49}
+    }
+
+- title: "Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning"
+  authors: "Christos Theodoropoulos, James Henderson, Andrei Catalin Coman, Marie-Francine Moens"
+  venue: "CoNLL 2021, SIGNLL Conference on Computational Natural Language Learning"
+  year: 2021
+  links:
+    PDF: https://aclanthology.org/2021.conll-1.27.pdf
+    Pre-print: https://arxiv.org/abs/2109.00840v1
+    Code: https://github.com/christos42/CLDR_CLNER_models
+    Video: https://www.youtube.com/watch?v=IoL3BaGW56g
+  bibtex: |
+    @inproceedings{theodoropoulos-etal-2021-imposing,
+      title     = {Imposing Relation Structure in Language-Model Embeddings Using Contrastive Learning},
+      author    = {Theodoropoulos, Christos and Henderson, James and Coman, Andrei Catalin and Moens, Marie-Francine},
+      booktitle = {Proceedings of the 25th Conference on Computational Natural Language Learning},
+      month     = nov,
+      year      = {2021},
+      address   = {Online},
+      publisher = {Association for Computational Linguistics},
+      pages     = {337--348},
+      doi       = {10.18653/v1/2021.conll-1.27},
+      url       = {https://aclanthology.org/2021.conll-1.27/}
+    }
+
+- title: "Automatic artifact removal of resting-state fMRI with Deep Neural Networks"
+  authors: "Christos Theodoropoulos, Christos Chatzichristos, Sabine Van Huffel"
+  venue: "EUSIPCO 2021, 29th European Signal Processing Conference"
+  year: 2021
+  links:
+    PDF: https://ieeexplore.ieee.org/abstract/document/9616349
+    Pre-print: https://arxiv.org/abs/2011.12113
+  bibtex: |
+    @inproceedings{theodoropoulos-etal-2021-automatic,
+      title     = {Automatic Artifact Removal of Resting-State {fMRI} with Deep Neural Networks},
+      author    = {Theodoropoulos, Christos and Chatzichristos, Christos and Van Huffel, Sabine},
+      booktitle = {2021 29th European Signal Processing Conference (EUSIPCO)},
+      month     = aug,
+      year      = {2021},
+      publisher = {IEEE},
+      pages     = {1236--1240},
+      doi       = {10.23919/EUSIPCO54536.2021.9616349},
+      url       = {https://doi.org/10.23919/EUSIPCO54536.2021.9616349}
+    }

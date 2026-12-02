@@ -136,6 +136,65 @@
     }
   });
 
+  /* ---------- External Links ---------- */
+  // Links written in the data files (Markdown) carry no target: open other sites in a new tab.
+  document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+    if (link.hostname && link.hostname !== window.location.hostname && !link.hasAttribute('target')) {
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener');
+    }
+  });
+
+  /* ---------- BibTeX ---------- */
+  function copyText(text, node) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    // Older browsers / non-https: select the entry and use the legacy command.
+    return new Promise(function (resolve, reject) {
+      var range = document.createRange();
+      range.selectNodeContents(node);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      try {
+        if (document.execCommand('copy')) { resolve(); } else { reject(); }
+      } catch (e) {
+        reject(e);
+      }
+    });
+  }
+
+  document.querySelectorAll('.bib-toggle').forEach(function (toggle) {
+    var body = toggle.closest('.row__body');
+    var panel = body && body.querySelector('.bib');
+    if (!panel) return;
+
+    toggle.addEventListener('click', function () {
+      var show = panel.hasAttribute('hidden');
+      if (show) {
+        panel.removeAttribute('hidden');
+      } else {
+        panel.setAttribute('hidden', '');
+      }
+      toggle.setAttribute('aria-expanded', show ? 'true' : 'false');
+    });
+
+    var copy = panel.querySelector('.bib__copy');
+    var code = panel.querySelector('.bib__code');
+    if (copy && code) {
+      copy.addEventListener('click', function () {
+        copyText(code.textContent, code).then(function () {
+          copy.textContent = 'Copied';
+        }, function () {
+          copy.textContent = 'Press Ctrl/Cmd + C';   // the entry is left selected
+        }).then(function () {
+          window.setTimeout(function () { copy.textContent = 'Copy'; }, 1800);
+        });
+      });
+    }
+  });
+
   /* ---------- Name Pronunciation ---------- */
   // Without JS the link simply opens the audio file.
   var pronounceLink = document.getElementById('pronounce-link');

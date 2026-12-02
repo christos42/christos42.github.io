@@ -1,0 +1,6 @@
+---
+layout: none
+---
+{% for pub in site.data.publications %}{% if pub.bibtex %}{{ pub.bibtex | strip }}
+
+{% endif %}{% endfor %}
